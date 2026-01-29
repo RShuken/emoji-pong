@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emoji Pong</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Emoji Pong</h1>
+    <div class="sub">
+      <span class="kbd">W/S</span> or <span class="kbd">↑/↓</span> to move • <span class="kbd">Space</span> to serve/pause • <span class="kbd">R</span> to reset
+    </div>
+  </header>
+
+  <main>
+    <div class="hud">
+      <div>🧑‍💻 You: <span id="scoreLeft">0</span></div>
+      <div>🤖 Bot: <span id="scoreRight">0</span></div>
+      <div class="status" id="status">Press Space to serve</div>
+    </div>
+
+    <canvas id="game" width="900" height="520" aria-label="Emoji Pong game"></canvas>
+
+    <section class="panel">
+      <div class="row">
+        <label>
+          Ball
+          <select id="ballEmoji">
+            <option>⚽️</option>
+            <option selected>🧿</option>
+            <option>🔥</option>
+            <option>💥</option>
+            <option>🍕</option>
+            <option>🪩</option>
+          </select>
+        </label>
+        <label>
+          Paddle
+          <select id="paddleEmoji">
+            <option selected>🧱</option>
+            <option>🟦</option>
+            <option>🟩</option>
+            <option>🪵</option>
+            <option>🛡️</option>
+          </select>
+        </label>
+        <label>
+          Difficulty
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="sound" checked />
+          Sound
+        </label>
+      </div>
+      <div class="row small">
+        Tip: Use your mouse/finger on the canvas to move your paddle too.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Made locally for you. No network calls.</span>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
